@@ -1,11 +1,12 @@
 {
-  "version": 11,
-  "versionCode": 11,
-  "name": "v0.9.2",
+  "version": 12,
+  "versionCode": 12,
+  "name": "v0.9.3",
   "date": "2026-12-05",
-  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.2/murshid-tanfeez.apk",
-  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.2/MurshidTanfeez.exe",
-  "md5": { "apk": "a92f4a163687ef3b89b7891892ad08ac", "exe": "5cbbee8dfad89bfa4ef58cd4f394d238" },
-  "source": { "file": "cx-app-v0.9.2-rc.txt", "bytes": 173557, "md5": "76732dae787b0cf58a65a8c75600d066" },
-  "notes": "v0.9.2: إصلاح زرار التحديث على أندرويد — الزرار بقى يفتح رابط التحديث في المتصفح بدل نافذة منبثقة، والفحص التلقائي مرة كل 24 ساعة كما هو. باقي مزايا v0.9 كما هي."
+  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.3/murshid-tanfeez.apk",
+  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.3/MurshidTanfeez.exe",
+  "md5": { "apk": "2ff8aa1cb37e579646843e405229d21a", "exe": "db4efbbc92dae4aa5ffdf85eca7ceefa" },
+  "sha256": { "apk": "a6123ff644d009046276f4e445dcf87294e90226f587dca4f60124a854313aca", "exe": "364a049b41e5c23ccc0f4fadb441c95d9652e96b23c8d82dcde4c45f8983fef9" },
+  "source": { "file": "cx-app-v0.9.3-rc.txt", "bytes": 177877, "md5": "cfaa1a4cadde57ea21156cae9c9acf4c" },
+  "notes": "v0.9.3: زرار التحديث بيحمّل ويثبّت جوه التطبيق، والتحديث المتاح بيفضل ظاهر بعد إغلاق التطبيق، ورابط التنزيل ظاهر للنسخ، وفحص التحديث بقى بمهلة وإعادة محاولة وروابط بديلة. باقي المزايا كما هي."
 }
