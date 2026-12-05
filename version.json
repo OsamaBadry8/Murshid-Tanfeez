@@ -1,22 +1,22 @@
 {
-  "version": 16,
-  "versionCode": 16,
-  "name": "v0.9.7",
+  "version": 18,
+  "versionCode": 18,
+  "name": "v0.9.8",
   "date": "2026-12-05",
-  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.7/murshid-tanfeez.apk",
-  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.7/MurshidTanfeez.exe",
+  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.8/murshid-tanfeez.apk",
+  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.8/MurshidTanfeez.exe",
   "md5": {
-    "apk": "3d94055fe30201137659d8fd803d355e",
-    "exe": "1dbede1886ccb233a41ced5fed8e6c65"
+    "apk": "7f86e250ee5312df10fba388a2a90154",
+    "exe": "4f7cffa38e1ef7ff735060bd19821c42"
   },
   "sha256": {
-    "apk": "36331f24aee9b96f2c040b489c3817da499533d708c24f4182cfa892e15549e1",
-    "exe": "b302ec33b80c71a092aa28c03fc2403aebde2f627e26be9d80bc2ed55128ce63"
+    "apk": "8785639c1da6940db036c9503d77aba99e41ac88487ec1a5edb5faae435f2d08",
+    "exe": "294a4ca83726ce68718d3a2f3ce955fdbb611f3c54f19959d0100f1c73963be2"
   },
   "source": {
-    "file": "cx-app-v0.9.7-rc.txt",
-    "bytes": 1757213,
-    "md5": "375e92d9b4a6e955b5968529a6b06852"
+    "file": "cx-app-v0.9.8-rc.txt",
+    "bytes": 1823281,
+    "md5": "ebf15967c678da392f47fef58ca904e6"
   },
-  "notes": "v0.9.7: قسم اللوحات (رفع PDF/DXF، فهرس وأرقام وأنواع اللوحات، النوتس والطبقات، فحص المقياس والوحدة، جداول كميات مربوطة بأسعار التطبيق)، والحفظ والطباعة على أندرويد من جوه التطبيق (CSV/DXF/نسخة احتياطية في التنزيلات + قائمة المشاركة، والطباعة بحفظ PDF)."
+  "notes": "v0.9.8: أسعار محلية لكل محافظة أو مورد مع مقارنة عروض الموردين وتدفق نقدي، تصميم مبدئي سوليد/هوردي، يومية الموقع، تغييرات التكلفة وقبل الصب، فحص مقاسات اللوحات من DXF، وتصغير صور اليومية وتحذير المساحة وعلامة مش محفوظ."
 }
