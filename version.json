@@ -1,12 +1,12 @@
 {
-  "version": 13,
-  "versionCode": 13,
-  "name": "v0.9.4",
+  "version": 14,
+  "versionCode": 14,
+  "name": "v0.9.5",
   "date": "2026-12-05",
-  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.4/murshid-tanfeez.apk",
-  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.4/MurshidTanfeez.exe",
-  "md5": { "apk": "570edc6f3a981102dad6a509e39f9076", "exe": "6f12f13d40b5b565e9692e09db34b8f6" },
-  "sha256": { "apk": "5189f984f874917cef8a400fdbd6510cf1543f62ae71821cb73f2c759029d710", "exe": "cb05d68783dd61359eb60d3d570fdf10c4eabfcff253096fc8289e2f7651766d" },
-  "source": { "file": "cx-app-v0.9.4-medium-rc.txt", "bytes": 271183, "md5": "d71a112bfb0ec558d587d6d17a0e3571" },
-  "notes": "v0.9.4: تصميم جديد للموبايل — أزرار 44 بكسل، خط 15، شريط سفلي بخمسة أزرار، خط كايرو مدمج، جداول مش بتتقص، وتحميل أسرع. وبها إصلاحات التحديث كلها."
+  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.5/murshid-tanfeez.apk",
+  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.5/MurshidTanfeez.exe",
+  "md5": { "apk": "4e027a76f1bccc00c6b841a07b4db0ac", "exe": "2ec9153300b165b9b71bdff2dc3e2d01" },
+  "sha256": { "apk": "2c3d09f02f29e0a85415a7aef61b1e8646e02bbfa5b54c274b1e135e80c5e5ec", "exe": "6e458640baa3255d32e5e48294ff24b52dcb45e578017ee5b37ea9617e3e5698" },
+  "source": { "file": "cx-app-v0.9.5-rc2.txt", "bytes": 273297, "md5": "8f2f1fb6a0fbc315937f42d9ecf6ab18" },
+  "notes": "v0.9.5: شرح مطوي تحت جدول مستويات التشطيب يوضح معنى كل عمود، وسطر بآخر تحديث للأسعار وعدد البنود، فوق تصميم 0.9.4 للجوال وإصلاحات التحديث."
 }
