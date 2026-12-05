@@ -1,12 +1,12 @@
 {
-  "version": 12,
-  "versionCode": 12,
-  "name": "v0.9.3",
+  "version": 13,
+  "versionCode": 13,
+  "name": "v0.9.4",
   "date": "2026-12-05",
-  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.3/murshid-tanfeez.apk",
-  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.3/MurshidTanfeez.exe",
-  "md5": { "apk": "2ff8aa1cb37e579646843e405229d21a", "exe": "db4efbbc92dae4aa5ffdf85eca7ceefa" },
-  "sha256": { "apk": "a6123ff644d009046276f4e445dcf87294e90226f587dca4f60124a854313aca", "exe": "364a049b41e5c23ccc0f4fadb441c95d9652e96b23c8d82dcde4c45f8983fef9" },
-  "source": { "file": "cx-app-v0.9.3-rc.txt", "bytes": 177877, "md5": "cfaa1a4cadde57ea21156cae9c9acf4c" },
-  "notes": "v0.9.3: زرار التحديث بيحمّل ويثبّت جوه التطبيق، والتحديث المتاح بيفضل ظاهر بعد إغلاق التطبيق، ورابط التنزيل ظاهر للنسخ، وفحص التحديث بقى بمهلة وإعادة محاولة وروابط بديلة. باقي المزايا كما هي."
+  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.4/murshid-tanfeez.apk",
+  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.4/MurshidTanfeez.exe",
+  "md5": { "apk": "570edc6f3a981102dad6a509e39f9076", "exe": "6f12f13d40b5b565e9692e09db34b8f6" },
+  "sha256": { "apk": "5189f984f874917cef8a400fdbd6510cf1543f62ae71821cb73f2c759029d710", "exe": "cb05d68783dd61359eb60d3d570fdf10c4eabfcff253096fc8289e2f7651766d" },
+  "source": { "file": "cx-app-v0.9.4-medium-rc.txt", "bytes": 271183, "md5": "d71a112bfb0ec558d587d6d17a0e3571" },
+  "notes": "v0.9.4: تصميم جديد للموبايل — أزرار 44 بكسل، خط 15، شريط سفلي بخمسة أزرار، خط كايرو مدمج، جداول مش بتتقص، وتحميل أسرع. وبها إصلاحات التحديث كلها."
 }
