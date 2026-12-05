@@ -1,22 +1,22 @@
 {
-  "version": 15,
-  "versionCode": 15,
-  "name": "v0.9.6",
+  "version": 16,
+  "versionCode": 16,
+  "name": "v0.9.7",
   "date": "2026-12-05",
-  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.6/murshid-tanfeez.apk",
-  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.6/MurshidTanfeez.exe",
+  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.7/murshid-tanfeez.apk",
+  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.7/MurshidTanfeez.exe",
   "md5": {
-    "apk": "3b139e7adad47ed76f38523d49fe9362",
-    "exe": "86cc0f9c8b0c96fbd9c6a9537e4919a4"
+    "apk": "3d94055fe30201137659d8fd803d355e",
+    "exe": "1dbede1886ccb233a41ced5fed8e6c65"
   },
   "sha256": {
-    "apk": "d9bc8f5973fd4c49c6184f67440002a6bad7ba39c127d64cf80b15f4b6782a5f",
-    "exe": "ebc484f7fcf4b1479f3a60f186138fcfec31e90b2d3d843a9fca893765c3a662"
+    "apk": "36331f24aee9b96f2c040b489c3817da499533d708c24f4182cfa892e15549e1",
+    "exe": "b302ec33b80c71a092aa28c03fc2403aebde2f627e26be9d80bc2ed55128ce63"
   },
   "source": {
-    "file": "cx-app-v0.9.6-rc.txt",
-    "bytes": 306872,
-    "md5": "fba7badac33e51a909f973674c61d799"
+    "file": "cx-app-v0.9.7-rc.txt",
+    "bytes": 1757213,
+    "md5": "375e92d9b4a6e955b5968529a6b06852"
   },
-  "notes": "v0.9.6: حاسبة كميات كاملة لكل عنصر بالمعادلات والهالك، وبحث سريع في الأقسام والأسعار والمشاريع، وفحص التحديث بقى بيسأل خدمة Apps Script الأول وجيت هاب احتياطي."
+  "notes": "v0.9.7: قسم اللوحات (رفع PDF/DXF، فهرس وأرقام وأنواع اللوحات، النوتس والطبقات، فحص المقياس والوحدة، جداول كميات مربوطة بأسعار التطبيق)، والحفظ والطباعة على أندرويد من جوه التطبيق (CSV/DXF/نسخة احتياطية في التنزيلات + قائمة المشاركة، والطباعة بحفظ PDF)."
 }
