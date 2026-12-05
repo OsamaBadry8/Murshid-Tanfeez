@@ -1,22 +1,22 @@
 {
-  "version": 18,
-  "versionCode": 18,
-  "name": "v0.9.8",
+  "version": 21,
+  "versionCode": 21,
+  "name": "v0.9.11",
   "date": "2026-12-05",
-  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.8/murshid-tanfeez.apk",
-  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.8/MurshidTanfeez.exe",
+  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.11/murshid-tanfeez.apk",
+  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.11/murshid-tanfeez.exe",
   "md5": {
-    "apk": "7f86e250ee5312df10fba388a2a90154",
-    "exe": "4f7cffa38e1ef7ff735060bd19821c42"
+    "apk": "216dcd452d88bf5af972ebaf2596bd00",
+    "exe": "c90f8822381cef376e561cdaffd95d8a"
   },
   "sha256": {
-    "apk": "8785639c1da6940db036c9503d77aba99e41ac88487ec1a5edb5faae435f2d08",
-    "exe": "294a4ca83726ce68718d3a2f3ce955fdbb611f3c54f19959d0100f1c73963be2"
+    "apk": "37fae30f98d0259e172985aa2d9f80dcb480d1a3abc9294308dfe57ee38be879",
+    "exe": "de2a24e1609e562c5c16d2a90d057bdcd9d42d30793ce1b00a344b35de4fad78"
   },
   "source": {
-    "file": "cx-app-v0.9.8-rc.txt",
-    "bytes": 1823281,
-    "md5": "ebf15967c678da392f47fef58ca904e6"
+    "file": "cx-app-v0.9.11-rc-a561920b.txt",
+    "bytes": 1926663,
+    "md5": "d8dc2ca476c29e7b04782baf94beb649"
   },
-  "notes": "v0.9.8: أسعار محلية لكل محافظة أو مورد مع مقارنة عروض الموردين وتدفق نقدي، تصميم مبدئي سوليد/هوردي، يومية الموقع، تغييرات التكلفة وقبل الصب، فحص مقاسات اللوحات من DXF، وتصغير صور اليومية وتحذير المساحة وعلامة مش محفوظ."
+  "notes": "v0.9.11: أسعار محلية لكل محافظة أو مورد مع مقارنة عروض الموردين وتدفق نقدي، تصميم سوليد/هوردي، يومية الموقع، تغييرات التكلفة وقبل الصب، فحص مقاسات اللوحات من DXF، تصغير صور اليومية، تحذير المساحة، وتخزين المشاريع في IndexedDB بدل الذاكرة المؤقتة. إصدار مجمّع واحد، ومفتاح توقيع جديد."
 }
