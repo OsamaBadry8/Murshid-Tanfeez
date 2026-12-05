@@ -1,0 +1,11 @@
+{
+  "version": 10,
+  "versionCode": 10,
+  "name": "v0.9.1",
+  "date": "2026-12-05",
+  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.1/murshid-tanfeez.apk",
+  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.1/MurshidTanfeez.exe",
+  "md5": { "apk": "983c26ee0ce6713be1af6c412500b4be", "exe": "53c0af1229427b6a34440a867a3a2e02" },
+  "source": { "file": "cx-app-v0.9.1-rc.txt", "bytes": 173540, "md5": "75be204d349cd6b12338d58f08906fce" },
+  "notes": "v0.9.1: إصلاح فحص التحديث — رابط version.json مدمج افتراضي على raw.githubusercontent، فحص تلقائي مرة كل 24 ساعة عند الفتح، ولو الفحص فشل يوجّه المستخدم لصفحة الإصدارات. باقي مزايا v0.9 كما هي."
+}
