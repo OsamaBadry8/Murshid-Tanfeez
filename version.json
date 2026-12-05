@@ -1,12 +1,22 @@
 {
-  "version": 14,
-  "versionCode": 14,
-  "name": "v0.9.5",
+  "version": 15,
+  "versionCode": 15,
+  "name": "v0.9.6",
   "date": "2026-12-05",
-  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.5/murshid-tanfeez.apk",
-  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.5/MurshidTanfeez.exe",
-  "md5": { "apk": "4e027a76f1bccc00c6b841a07b4db0ac", "exe": "2ec9153300b165b9b71bdff2dc3e2d01" },
-  "sha256": { "apk": "2c3d09f02f29e0a85415a7aef61b1e8646e02bbfa5b54c274b1e135e80c5e5ec", "exe": "6e458640baa3255d32e5e48294ff24b52dcb45e578017ee5b37ea9617e3e5698" },
-  "source": { "file": "cx-app-v0.9.5-rc2.txt", "bytes": 273297, "md5": "8f2f1fb6a0fbc315937f42d9ecf6ab18" },
-  "notes": "v0.9.5: شرح مطوي تحت جدول مستويات التشطيب يوضح معنى كل عمود، وسطر بآخر تحديث للأسعار وعدد البنود، فوق تصميم 0.9.4 للجوال وإصلاحات التحديث."
+  "url": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.6/murshid-tanfeez.apk",
+  "winUrl": "https://github.com/OsamaBadry8/Murshid-Tanfeez/releases/download/v0.9.6/MurshidTanfeez.exe",
+  "md5": {
+    "apk": "3b139e7adad47ed76f38523d49fe9362",
+    "exe": "86cc0f9c8b0c96fbd9c6a9537e4919a4"
+  },
+  "sha256": {
+    "apk": "d9bc8f5973fd4c49c6184f67440002a6bad7ba39c127d64cf80b15f4b6782a5f",
+    "exe": "ebc484f7fcf4b1479f3a60f186138fcfec31e90b2d3d843a9fca893765c3a662"
+  },
+  "source": {
+    "file": "cx-app-v0.9.6-rc.txt",
+    "bytes": 306872,
+    "md5": "fba7badac33e51a909f973674c61d799"
+  },
+  "notes": "v0.9.6: حاسبة كميات كاملة لكل عنصر بالمعادلات والهالك، وبحث سريع في الأقسام والأسعار والمشاريع، وفحص التحديث بقى بيسأل خدمة Apps Script الأول وجيت هاب احتياطي."
 }
